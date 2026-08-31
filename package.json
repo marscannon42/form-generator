@@ -1,9 +1,12 @@
 {
   "name": "form-generator",
   "version": "1.0.0",
-  "description": "## Before You Can Begin",
+  "type": "module",
   "main": "index.js",
   "scripts": {
+    "start-backend": "cd backend && python3 base.py",
+    "start-frontend": "vite",
+    "dev": "concurrently \"npm run start-backend\" \"npm run start-frontend\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,6 +20,23 @@
   },
   "homepage": "https://github.com/mallorysmith64/form-generator#readme",
   "dependencies": {
-    "netlify-cli": "^26.2.0"
+    "netlify-cli": "^26.2.0",
+    "react": "^19.2.8",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "react-dom": "^19.2.8",
+    "usehooks-ts": "^3.1.1",
+    "uuid": "^14.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "axios": "^1.20.0",
+    "concurrently": "^10.0.5",
+    "react-router-dom": "^7.18.3",
+    "sass-embedded": "^1.103.1",
+    "vite": "^8.2.2"
   }
 }
